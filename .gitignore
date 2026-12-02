@@ -1,0 +1,27 @@
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Arquivos de backup
+*~
+*.bak
+*.swp
+*.swo
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Arquivos de ambiente e possíveis segredos
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
